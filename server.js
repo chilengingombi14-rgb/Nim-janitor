@@ -29,7 +29,7 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'GLM': 'z-ai/glm-5.2',
+  'kimi': 'moonshotai/kimi-k3.1-pro',
   'gemma': 'google/gemma-4-31b-it',
   'deepseek': 'deepseek-ai/deepseek-v4-flash-0731',
 };
