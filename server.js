@@ -31,7 +31,7 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 const MODEL_MAPPING = {
   'kimi': 'moonshotai/kimi-k3.1-pro',
   'glm': 'z-ai/glm-5.3-flash',
-  'deepseek': 'deepseek-ai/deepseek-v4-flash-0731',
+  'qwen': 'qwen/qwen4-35b-a3b',
 };
 
 // Root endpoint
