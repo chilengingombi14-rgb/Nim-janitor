@@ -32,6 +32,7 @@ const MODEL_MAPPING = {
   'kimi': 'moonshotai/kimi-k3.1-pro',
   'glm': 'z-ai/glm-5.3-flash',
   'qwen': 'qwen/qwen4-35b-a3b',
+  'stepfun': 'stepfun-ai/step-5-preview', 
 };
 
 // Root endpoint
